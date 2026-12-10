@@ -1,6 +1,6 @@
 // 自動生成（offline/buildServiceWorker.ts）。手で編集しない。
-const CACHE = 'riron-cd8288cbfaad';
-const FILES = ["./","./index.html","./assets/firebase-CHTgJxho.js","./assets/index-CUcC2hpL.js","./assets/index-viHD00AL.css","./fonts/BIZUDMincho-Bold.woff2","./fonts/BIZUDMincho-Regular.woff2","./fonts/OFL.txt","./icons/icon-v2-192.png","./icons/icon-v2-512.png","./icons/icon-v2-maskable-512.png","./manifest.webmanifest"];
+const CACHE = 'riron-f6b3d12656a3';
+const FILES = ["./","./index.html","./assets/firebase-CHTgJxho.js","./assets/index-CTiOY_xj.css","./assets/index-DdSUzPTL.js","./fonts/BIZUDMincho-Bold.woff2","./fonts/BIZUDMincho-Regular.woff2","./fonts/OFL.txt","./icons/icon-v2-192.png","./icons/icon-v2-512.png","./icons/icon-v2-maskable-512.png","./manifest.webmanifest"];
 
 self.addEventListener('install', (event) => {
   // cache: 'reload' ＝ ブラウザや公開先の一時保存を使わず、必ずサーバーから最新を取る（古い版と新しい版が混ざらない）
